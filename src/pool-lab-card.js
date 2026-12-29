@@ -17,7 +17,7 @@ import {
   formatRelativeTime,
 } from "./format.js";
 import { CARD_CSS } from "./styles.js";
-import { CARD_TAG, CARD_VERSION } from "./constants.js";
+import { CARD_TAG, CARD_VERSION, EDITOR_TAG } from "./constants.js";
 
 /** Icono del chip de estado de cada tile. */
 const STATUS_ICONS = {
@@ -39,6 +39,11 @@ const SUMMARY_ICONS = {
 const TICK_MS = 30000;
 
 class PoolLabCard extends HTMLElement {
+  static async getConfigElement() {
+    await customElements.whenDefined(EDITOR_TAG);
+    return document.createElement(EDITOR_TAG);
+  }
+
   static getStubConfig() {
     return {};
   }
