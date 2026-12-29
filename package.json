@@ -1,6 +1,6 @@
 {
   "name": "pool-lab-card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Modern Home Assistant card to display Pool Lab water quality measurements (pH, chlorine, alkalinity, cyanuric acid, phosphates) with ideal ranges",
   "main": "dist/pool-lab-card.js",

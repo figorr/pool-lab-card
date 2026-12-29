@@ -2,7 +2,7 @@
 
 export const CARD_TAG = "pool-lab-card";
 export const EDITOR_TAG = "pool-lab-card-editor";
-export const CARD_VERSION = "1.0.0";
+export const CARD_VERSION = "1.0.1";
 
 export const DEFAULT_TITLE = "Pool Lab";
 export const DEFAULT_ICON = "mdi:pool";
