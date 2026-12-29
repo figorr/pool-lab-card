@@ -1,0 +1,68 @@
+# Ejemplos de configuración de Pool Lab Card.
+# Copia el bloque que necesites dentro de una tarjeta de tipo `custom:pool-lab-card`.
+
+# 1) Configuración mínima: detecta los sensores automáticamente y muestra los 7 parámetros.
+type: custom:pool-lab-card
+
+---
+
+# 2) Tarjeta completa con título, icono y todas las opciones explícitas.
+type: custom:pool-lab-card
+title: Piscina
+icon: mdi:pool
+language: auto
+columns: auto
+show_range: true
+show_measured: true
+sensors:
+  - ph
+  - cloro_libre
+  - cloro_total
+  - cloro_combinado
+  - alcalinidad
+  - acido_cianurico
+  - fosfatos
+
+---
+
+# 3) Versión compacta: solo los parámetros principales, en 2 columnas y sin fechas.
+type: custom:pool-lab-card
+title: Calidad del agua
+icon: mdi:waves
+language: es
+columns: 2
+show_range: true
+show_measured: false
+sensors:
+  - ph
+  - cloro_libre
+  - alcalinidad
+  - acido_cianurico
+
+---
+
+# 4) Overrides de entidades: útil si has renombrado algún sensor.
+type: custom:pool-lab-card
+title: Piscina
+icon: mdi:pool
+language: auto
+show_range: true
+show_measured: true
+entities:
+  ph: sensor.piscina_ph
+  cloro_libre: sensor.piscina_cloro
+  cloro_total: sensor.piscina_cloro_total
+  cloro_combinado: sensor.piscina_cloro_combinado
+  alcalinidad: sensor.piscina_alcalinidad
+  acido_cianurico: sensor.piscina_acido_cianurico
+  fosfatos: sensor.piscina_fosfatos
+
+---
+
+# 5) En una vista de secciones (Home Assistant 2024.3+), a ancho completo.
+type: grid
+cards:
+  - type: custom:pool-lab-card
+    title: Pool Lab
+    icon: mdi:pool
+    columns: 3

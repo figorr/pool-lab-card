@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Pool Lab Card - dev preview</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        padding: 16px;
+        box-sizing: border-box;
+        background: var(--primary-background-color);
+        font-family: Roboto, "Segoe UI", system-ui, sans-serif;
+      }
+      body.theme-light {
+        --primary-color: #03a9f4;
+        --text-primary-color: #ffffff;
+        --primary-background-color: #eef2f6;
+        --card-background-color: #ffffff;
+        --ha-card-background: #ffffff;
+        --primary-text-color: #1f2937;
+        --secondary-text-color: #6b7280;
+        --divider-color: rgba(0, 0, 0, 0.12);
+        --ha-card-border-width: 1px;
+        --ha-card-border-color: #e3e8ee;
+        --ha-card-border-radius: 24px;
+        --ha-card-box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+        --error-color: #db4437;
+        --warning-color: #ffa600;
+        --success-color: #43a047;
+      }
+      body.theme-dark {
+        --primary-color: #03a9f4;
+        --text-primary-color: #ffffff;
+        --primary-background-color: #0f1419;
+        --card-background-color: #1b222c;
+        --ha-card-background: #1b222c;
+        --primary-text-color: #e8edf3;
+        --secondary-text-color: #9aa7b6;
+        --divider-color: rgba(255, 255, 255, 0.12);
+        --ha-card-border-width: 1px;
+        --ha-card-border-color: #2a3441;
+        --ha-card-border-radius: 24px;
+        --ha-card-box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+        --error-color: #ef5350;
+        --warning-color: #ffca28;
+        --success-color: #4caf50;
+      }
+      #root {
+        width: var(--preview-width, 420px);
+        max-width: 100%;
+        margin: 0 auto;
+      }
+      #editor-host {
+        width: min(560px, 100%);
+        margin: 0 auto;
+        padding: 16px;
+        box-sizing: border-box;
+        border-radius: 12px;
+        background: var(--ha-card-background);
+        color: var(--primary-text-color);
+      }
+      #editor-host[hidden] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="editor-host" hidden></div>
+    <script type="module" src="./harness.js"></script>
+  </body>
+</html>
