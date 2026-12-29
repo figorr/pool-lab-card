@@ -1,3 +1,10 @@
+## [1.0.2](https://github.com/figorr/pool-lab-card/compare/v1.0.1...v1.0.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* publicar la tarjeta sin el tinte decorativo de cabecera ([4b40d89](https://github.com/figorr/pool-lab-card/commit/4b40d89a57939aaa7152eb27c2d1c02904f0d622))
+
 ## [1.0.1](https://github.com/figorr/pool-lab-card/compare/v1.0.0...v1.0.1) (2026-12-29)
 
 
