@@ -22,8 +22,6 @@ ha-icon { display: inline-flex; pointer-events: none; }
 button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 
 .card {
-  position: relative;
-  overflow: hidden;
   padding: 18px;
   color: var(--plc-text);
   background: var(--plc-card);
@@ -34,18 +32,6 @@ button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-c
   font-size: 14px;
   line-height: 1.3;
 }
-.card::before {
-  content: "";
-  position: absolute;
-  top: -120px;
-  left: -80px;
-  width: 230px;
-  height: 190px;
-  border-radius: 50%;
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--plc-cyan) 13%, transparent), transparent);
-  pointer-events: none;
-}
-.card > * { position: relative; }
 
 /* Cabecera ---------------------------------------------------------------- */
 .head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
